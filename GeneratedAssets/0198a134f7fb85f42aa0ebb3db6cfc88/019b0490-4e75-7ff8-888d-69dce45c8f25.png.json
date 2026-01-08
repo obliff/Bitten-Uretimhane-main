@@ -1,0 +1,29 @@
+{
+    "asset": "0198a134f7fb85f42aa0ebb3db6cfc88",
+    "fileName": "019b0490-4e75-7ff8-888d-69dce45c8f25.png",
+    "prompt": "grenade icon",
+    "negativePrompt": "",
+    "model": "78c73bd3-8b24-4f9e-b4e1-a63152f9994b",
+    "modelName": "Anime",
+    "customSeed": -1,
+    "w3CTraceId": "ef5d4a7ac5e4688d6304c46903588f94",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": [
+            {
+                "doodleReferenceType": 8,
+                "doodle": [],
+                "label": "Style",
+                "strength": 0.25,
+                "invertStrength": false,
+                "assetReferenceGuid": "06db02b9f10893141be801cdfe680d44"
+            }
+        ]
+    },
+    "upscaleFactor": 0
+}

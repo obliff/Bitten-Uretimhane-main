@@ -1,0 +1,11 @@
+{
+    "asset": "ecd69b3d3dee2c54eb57694a74086d3b",
+    "fileName": "019b0493-81c5-7778-a51c-6d58a95ce760_Preview.png",
+    "prompt": "stone ground",
+    "negativePrompt": "",
+    "model": "44ec3749-963a-44b1-aa54-dc19f6ed8ab2",
+    "modelName": "Unity Texture2D",
+    "customSeed": 1273307143,
+    "w3CTraceId": "7394dcfa3fff229ecd512aeab302bfd8",
+    "refinementMode": "Generation"
+}

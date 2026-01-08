@@ -1,0 +1,11 @@
+{
+    "asset": "79c3b31fb2c8e3744bc79ff88cb74345",
+    "fileName": "019b0492-cc0f-7143-a30e-672752e6272c.pose.json",
+    "prompt": "throw a rock",
+    "negativePrompt": "",
+    "model": "9e46c009-67d8-4254-a3a0-32e3168247ee",
+    "modelName": "Text to Motion",
+    "customSeed": 1993989888,
+    "w3CTraceId": "831dd34f3bede5ced501f5fe9169ec2d",
+    "isTrimmed": false
+}

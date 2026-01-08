@@ -1,0 +1,11 @@
+{
+    "asset": "79c3b31fb2c8e3744bc79ff88cb74345",
+    "fileName": "019b0490-f128-7b3a-9867-1413429537ba.pose.json",
+    "prompt": "pick up a rock",
+    "negativePrompt": "",
+    "model": "9e46c009-67d8-4254-a3a0-32e3168247ee",
+    "modelName": "Text to Motion",
+    "customSeed": 139157197,
+    "w3CTraceId": "1dfdd05e78d19c39106a59aeff072848",
+    "isTrimmed": false
+}

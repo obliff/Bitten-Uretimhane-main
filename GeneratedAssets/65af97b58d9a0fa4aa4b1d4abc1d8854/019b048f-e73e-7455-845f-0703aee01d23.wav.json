@@ -1,0 +1,13 @@
+{
+    "asset": "65af97b58d9a0fa4aa4b1d4abc1d8854",
+    "fileName": "019b048f-e73e-7455-845f-0703aee01d23.wav",
+    "prompt": "coin collected sound effect",
+    "negativePrompt": "",
+    "model": "63463307-7362-4155-a628-25deab99fd57",
+    "modelName": "Beatoven Sound Effect",
+    "customSeed": -1,
+    "w3CTraceId": "d07ab46a684a7c595c632035fbe8f5f4",
+    "duration": 10.0,
+    "autoTrim": false,
+    "hasReference": false
+}

@@ -1,0 +1,29 @@
+{
+    "asset": "0198a134f7fb85f42aa0ebb3db6cfc88",
+    "fileName": "019b048d-b830-7714-a107-fb46d3533205.png",
+    "prompt": "grenade icon",
+    "negativePrompt": "",
+    "model": "9b6d7135-dd33-43ae-b148-cd1212ca7052",
+    "modelName": "16-bit Pixel",
+    "customSeed": -1,
+    "w3CTraceId": "462f234546659edf5ed4115c25a0b70f",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": [
+            {
+                "doodleReferenceType": 8,
+                "doodle": [],
+                "label": "Style",
+                "strength": 0.25,
+                "invertStrength": false,
+                "assetReferenceGuid": "06db02b9f10893141be801cdfe680d44"
+            }
+        ]
+    },
+    "upscaleFactor": 0
+}

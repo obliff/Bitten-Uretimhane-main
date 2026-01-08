@@ -1,0 +1,13 @@
+{
+    "asset": "65af97b58d9a0fa4aa4b1d4abc1d8854",
+    "fileName": "019b0490-adf0-70d7-8e2d-6dbd5e6b5888.wav",
+    "prompt": "coin collected sound effect",
+    "negativePrompt": "",
+    "model": "5de0686a-fb27-40e5-9df0-28ae810d70ca",
+    "modelName": "ElevenLabs Sound Effects V2",
+    "customSeed": -1,
+    "w3CTraceId": "fa1d83fa76ae9effff7d0df1b65a9dc5",
+    "duration": 1.0,
+    "autoTrim": true,
+    "hasReference": false
+}

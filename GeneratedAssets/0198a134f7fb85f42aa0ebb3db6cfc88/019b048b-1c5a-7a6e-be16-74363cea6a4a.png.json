@@ -1,0 +1,20 @@
+{
+    "asset": "0198a134f7fb85f42aa0ebb3db6cfc88",
+    "fileName": "019b048b-1c5a-7a6e-be16-74363cea6a4a.png",
+    "prompt": "grenade icon",
+    "negativePrompt": "",
+    "model": "5b5b2af1-6ea4-4266-b087-cc9f3bf4f450",
+    "modelName": "Flux.1 Dev",
+    "customSeed": -1,
+    "w3CTraceId": "32be7b6b7737135275c36e4039984a87",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}
